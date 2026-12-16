@@ -1,0 +1,12 @@
+lifecycle_stage,lead_count,percentage
+Subscriber,70,29.17
+MQL,31,12.92
+SQL,26,10.83
+Opportunity,23,9.58
+Lost,18,7.5
+Customer - Support,17,7.08
+Customer - Onboarding,14,5.83
+Customer - Active,14,5.83
+Customer - Expired,13,5.42
+Dormant,10,4.17
+Customer - Renewal Due,4,1.67

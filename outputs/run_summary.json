@@ -1,0 +1,68 @@
+{
+    "status": "success",
+    "reference_date": "2026-11-16",
+    "run_timestamp": "2026-12-16T06:29:41.718022",
+    "duration_seconds": 1.806,
+    "raw_records": 1471,
+    "clean_records": 1428,
+    "excluded_records": 43,
+    "retention_rate_pct": 97.08,
+    "routed_leads": 240,
+    "team_queue_files": 9,
+    "dataset_counts": {
+        "leads": {
+            "raw": 259,
+            "clean": 240,
+            "excluded": 19
+        },
+        "activities": {
+            "raw": 963,
+            "clean": 942,
+            "excluded": 21
+        },
+        "opportunities": {
+            "raw": 99,
+            "clean": 99,
+            "excluded": 0
+        },
+        "orders": {
+            "raw": 68,
+            "clean": 66,
+            "excluded": 2
+        },
+        "tickets": {
+            "raw": 82,
+            "clean": 81,
+            "excluded": 1
+        }
+    },
+    "lifecycle_distribution": {
+        "Subscriber": 70,
+        "MQL": 31,
+        "SQL": 26,
+        "Opportunity": 23,
+        "Lost": 18,
+        "Customer - Support": 17,
+        "Customer - Active": 14,
+        "Customer - Onboarding": 14,
+        "Customer - Expired": 13,
+        "Dormant": 10,
+        "Customer - Renewal Due": 4
+    },
+    "team_distribution": {
+        "Marketing Nurture": 101,
+        "Inside Sales": 38,
+        "Win-back": 31,
+        "Service": 17,
+        "Account Management": 14,
+        "Customer Success (Onboarding)": 14,
+        "Enterprise Sales": 11,
+        "Reactivation": 10,
+        "Renewals": 4
+    },
+    "priority_distribution": {
+        "P3": 112,
+        "P2": 68,
+        "P1": 60
+    }
+}

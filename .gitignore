@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated runtime files
+logs/
+*.db
+*.sqlite
+*.sqlite3
+.venv_verify/
+project_review.txt
+
